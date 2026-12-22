@@ -1,4 +1,5 @@
 writer,opponent,stories,wins,ties,losses,valid
+claude-opus-5-6-high,claude-opus-5-5-high,50,50,0,0,300
 claude-opus-5-6-high,claude-sonnet-5-6-high,11,8,3,0,66
 claude-opus-5-6-high,gpt-6.3-astra-high,11,6,1,4,66
 claude-opus-5-6-high,qwen4-max-high,8,8,0,0,48

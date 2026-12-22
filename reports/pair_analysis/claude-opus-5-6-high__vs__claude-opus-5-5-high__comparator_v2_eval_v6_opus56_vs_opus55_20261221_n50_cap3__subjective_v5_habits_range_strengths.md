@@ -8,7 +8,7 @@ Given the same short-fiction prompts, Claude Opus 5.6 (high) more often turns th
 
 ## Quantitative context
 
-The 300 judgments belong to this study alone. Ten primary packets covered all 50 prompts and two further packets revisited ten of them. Seven quotations in three readings were shortened to contiguous, source-verified passages. One more reading required joining three separately tagged paragraphs without changing their text. The editor saw all 73 claims and the strengths and shared features from one judge per prompt. The original responses remain archived.
+The leaderboard also includes the 300 judgments on these 50 prompts. Ten primary packets covered all 50 prompts and two further packets revisited ten of them. Seven quotations in three readings were shortened to contiguous, source-verified passages. One more reading required joining three separately tagged paragraphs without changing their text. The editor saw all 73 claims and the strengths and shared features from one judge per prompt. The original responses remain archived.
 
 Across 50 matched prompts, the focus model recorded 50 wins, 0 ties, and 0 losses at the ±0.5 tie threshold. Its mean signed margin was +2.060 ± 0.113 (95% normal half-width).
 

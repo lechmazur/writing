@@ -8,7 +8,7 @@ Higher ratings mean stronger estimated performance within this comparison set. S
 
 ![Comparison ratings](images/inter_llm_comparison_thurstone_ratings.png)
 
-The ranking combines judgments from earlier and newer evaluator models. It covers **74 writer models**, **1,328 direct model pairings**, **21,950 distinct story pairs**, and **143,128 judgments**. Each direct model pairing can include stories from multiple matched prompts. The chart shows 30 selected models; the table lists every rated model with its overall rank.
+The ranking combines judgments from earlier and newer evaluator models. It covers **74 writer models**, **1,329 direct model pairings**, **22,000 distinct story pairs**, and **143,428 judgments**. Each direct model pairing can include stories from multiple matched prompts. The chart shows 30 selected models; the table lists every rated model with its overall rank.
 
 The shaded ranges show how much scores vary across 300 resamples of stories and evaluators (bootstrap). The table gives the 95% bootstrap intervals. Estimated win chance is a model's average predicted probability of beating another model in the full comparison set.
 
@@ -16,80 +16,80 @@ The shaded ranges show how much scores vary across 300 resamples of stories and 
 
 | Rank | Model | Comparison score | Estimated win chance | 95% bootstrap interval |
 | ---: | --- | ---: | ---: | --- |
-| 1 | **Claude Opus 5.6 (high)** | 4.307 | 96% | 4.168 to 4.461 |
-| 2 | GPT-6.3 Astra (high) | 4.109 | 95% | 4.023 to 4.199 |
-| 3 | GPT-6.2 Astra (high) | 4.063 | 94% | 3.991 to 4.143 |
-| 4 | **Claude Sonnet 5.6 (high)** | 3.652 | 92% | 3.498 to 3.804 |
-| 5 | Claude Fable 5.2 (high) | 3.320 | 89% | 3.256 to 3.386 |
-| 6 | Qwen 4 Max (high)⁂ | 3.286 | 89% | 3.219 to 3.351 |
-| 7 | Claude Fable 5.1 (high) | 3.281 | 89% | 3.190 to 3.359 |
-| 8 | Claude Opus 5 (xhigh) | 3.216 | 89% | 3.155 to 3.271 |
-| 9 | Claude Opus 5.5 (high) | 3.101 | 88% | 3.027 to 3.175 |
-| 10 | GPT-6 Astra (high) | 2.920 | 86% | 2.866 to 2.982 |
-| 11 | Claude Opus 5 (high) | 2.818 | 85% | 2.718 to 2.923 |
-| 12 | GLM-5.3 (max) | 2.368 | 81% | 2.299 to 2.446 |
-| 13 | Claude Fable 5 (high)§ | 2.361 | 81% | 2.305 to 2.425 |
-| 14 | Kimi K3.1 Pro (high) | 2.121 | 78% | 2.053 to 2.198 |
-| 15 | GPT-5.6 Sol (xhigh) | 1.975 | 76% | 1.897 to 2.050 |
-| 16 | GPT-5.5 (xhigh) | 1.945 | 76% | 1.866 to 2.004 |
-| 17 | Kimi K3 | 1.878 | 75% | 1.802 to 1.947 |
-| 18 | Tencent Hy4 (high) | 1.813 | 74% | 1.739 to 1.888 |
-| 19 | GPT-5.6 Sol (high) | 1.786 | 74% | 1.702 to 1.873 |
-| 20 | GPT-5.4 (medium) | 1.466 | 70% | 1.357 to 1.580 |
-| 21 | GPT-5.4 (xhigh) | 1.460 | 70% | 1.347 to 1.566 |
-| 22 | Gemini 4 Carbon (high) | 1.391 | 69% | 1.318 to 1.473 |
-| 23 | **Mistral 5 Flash (high)** | 1.382 | 69% | 1.110 to 1.649 |
-| 24 | Muse Wonder (high) | 1.371 | 69% | 1.310 to 1.438 |
-| 25 | Claude Opus 4.7 (high)† | 1.271 | 68% | 1.175 to 1.364 |
-| 26 | **Step 5 (high)¹** | 1.253 | 67% | 1.031 to 1.479 |
-| 27 | Claude Sonnet 4.6 Thinking 16K | 1.160 | 66% | 1.053 to 1.263 |
-| 28 | **MiniMax M4 (high)** | 1.126 | 66% | 0.897 to 1.335 |
-| 29 | Xiaomi MiMo V2.6 Pro (thinking)※ | 0.972 | 64% | 0.878 to 1.079 |
-| 30 | Claude Opus 4.6 Thinking 16K | 0.627 | 59% | 0.454 to 0.786 |
-| 31 | Claude Opus 4.8 (xhigh) | 0.276 | 54% | 0.178 to 0.378 |
-| 32 | Muse Spark 1.1 (high) | 0.272 | 54% | 0.159 to 0.384 |
-| 33 | Gemini 4 Argon (high) | 0.262 | 54% | 0.176 to 0.353 |
-| 34 | Muse Spark 1.3 (high) | 0.006 | 50% | -0.075 to 0.081 |
-| 35 | GLM-5.2 (max) | -0.042 | 49% | -0.150 to 0.058 |
-| 36 | DeepSeek V4 Pro (high) | -0.080 | 49% | -0.157 to -0.007 |
-| 37 | Grok 4.7 (high) | -0.162 | 48% | -0.307 to -0.021 |
-| 38 | GPT-5.2 (medium) | -0.170 | 48% | -0.327 to -0.015 |
-| 39 | Claude Opus 4.8 (high)‡ | -0.237 | 47% | -0.363 to -0.110 |
-| 40 | Step 5 Preview (high) | -0.392 | 44% | -0.496 to -0.294 |
-| 41 | Gemini 3.8 Flash (high) | -0.397 | 44% | -0.494 to -0.290 |
-| 42 | Qwen 3.8 Max¶ | -0.402 | 44% | -0.498 to -0.319 |
-| 43 | Kimi K2.6 | -0.415 | 44% | -0.527 to -0.313 |
-| 44 | Muse Spark 1.2 (high) | -0.556 | 42% | -0.668 to -0.444 |
-| 45 | MiniMax-M3 | -0.619 | 41% | -0.717 to -0.505 |
-| 46 | DeepSeek V4.1 Flash 1214 (high) | -0.679 | 40% | -0.784 to -0.578 |
-| 47 | Mistral Medium 3.1 | -0.885 | 37% | -1.005 to -0.737 |
-| 48 | ByteDance Seed2.1 Pro | -0.901 | 37% | -0.985 to -0.812 |
-| 49 | DeepSeek V4.1 Flash (high) | -1.023 | 35% | -1.104 to -0.937 |
-| 50 | DeepSeek V4 Pro Preview | -1.039 | 35% | -1.153 to -0.940 |
-| 51 | Xiaomi MiMo V2.5 Pro | -1.181 | 33% | -1.307 to -1.045 |
-| 52 | Qwen 3 Max Preview | -1.184 | 33% | -1.369 to -0.982 |
-| 53 | Qwen3.8-27B^ | -1.195 | 33% | -1.310 to -1.076 |
-| 54 | Gemini 3.7 Flash (high) | -1.220 | 33% | -1.342 to -1.098 |
-| 55 | Qwen 3.6 Max Preview | -1.431 | 30% | -1.564 to -1.303 |
-| 56 | GLM-5.1 | -1.526 | 29% | -1.698 to -1.348 |
-| 57 | Kimi K2.5 Thinking | -1.583 | 28% | -1.735 to -1.409 |
-| 58 | Xiaomi MiMo V2 Pro | -1.713 | 26% | -1.928 to -1.492 |
-| 59 | Baidu Ernie 5.1 | -1.730 | 26% | -1.846 to -1.617 |
-| 60 | Mistral Large 4 (high) | -2.123 | 21% | -2.204 to -2.036 |
-| 61 | Mistral Large 3 | -2.272 | 20% | -2.393 to -2.161 |
-| 62 | Gemma 4 31B Reasoning | -2.275 | 20% | -2.353 to -2.208 |
-| 63 | ByteDance Seed2.0 Pro | -2.405 | 18% | -2.519 to -2.296 |
-| 64 | Gemini 3.5 Flash | -2.477 | 17% | -2.578 to -2.381 |
-| 65 | Gemini 3.1 Pro Preview | -2.659 | 16% | -2.758 to -2.555 |
-| 66 | Qwen 3.6 Plus | -2.778 | 15% | -2.955 to -2.606 |
-| 67 | Mistral Medium 3.5 | -2.905 | 13% | -3.001 to -2.812 |
-| 68 | Qwen 3.7 Max | -3.154 | 11% | -3.292 to -3.027 |
-| 69 | DeepSeek V3.2 | -3.362 | 10% | -3.640 to -3.087 |
-| 70 | Grok 4.6 (high) | -3.395 | 10% | -3.553 to -3.261 |
-| 71 | GPT-OSS-120B | -3.483 | 9% | -3.565 to -3.388 |
-| 72 | MiniMax-M2.7 | -4.250 | 5% | -4.399 to -4.101 |
-| 73 | Grok 4.3 | -4.740 | 3% | -4.909 to -4.554 |
-| 74 | Grok 4.5 (high) | -5.573 | 1% | -5.663 to -5.484 |
+| 1 | **Claude Opus 5.6 (high)** | 4.566 | 97% | 4.452 to 4.670 |
+| 2 | GPT-6.3 Astra (high) | 4.110 | 95% | 4.026 to 4.194 |
+| 3 | GPT-6.2 Astra (high) | 4.059 | 94% | 3.986 to 4.140 |
+| 4 | **Claude Sonnet 5.6 (high)** | 3.676 | 92% | 3.528 to 3.832 |
+| 5 | Claude Fable 5.2 (high) | 3.318 | 89% | 3.247 to 3.396 |
+| 6 | Qwen 4 Max (high)⁂ | 3.285 | 89% | 3.210 to 3.349 |
+| 7 | Claude Fable 5.1 (high) | 3.273 | 89% | 3.207 to 3.359 |
+| 8 | Claude Opus 5 (xhigh) | 3.209 | 89% | 3.150 to 3.259 |
+| 9 | Claude Opus 5.5 (high) | 3.056 | 87% | 2.979 to 3.129 |
+| 10 | GPT-6 Astra (high) | 2.916 | 86% | 2.856 to 2.979 |
+| 11 | Claude Opus 5 (high) | 2.808 | 85% | 2.712 to 2.902 |
+| 12 | GLM-5.3 (max) | 2.363 | 81% | 2.289 to 2.434 |
+| 13 | Claude Fable 5 (high)§ | 2.357 | 81% | 2.300 to 2.422 |
+| 14 | Kimi K3.1 Pro (high) | 2.119 | 78% | 2.048 to 2.191 |
+| 15 | GPT-5.6 Sol (xhigh) | 1.970 | 76% | 1.897 to 2.046 |
+| 16 | GPT-5.5 (xhigh) | 1.940 | 76% | 1.881 to 2.007 |
+| 17 | Kimi K3 | 1.872 | 75% | 1.801 to 1.951 |
+| 18 | Tencent Hy4 (high) | 1.810 | 74% | 1.741 to 1.880 |
+| 19 | GPT-5.6 Sol (high) | 1.781 | 74% | 1.699 to 1.868 |
+| 20 | GPT-5.4 (medium) | 1.461 | 70% | 1.320 to 1.576 |
+| 21 | GPT-5.4 (xhigh) | 1.455 | 70% | 1.336 to 1.542 |
+| 22 | **Mistral 5 Flash (high)** | 1.401 | 69% | 1.172 to 1.653 |
+| 23 | Gemini 4 Carbon (high) | 1.388 | 69% | 1.313 to 1.464 |
+| 24 | Muse Wonder (high) | 1.367 | 69% | 1.303 to 1.436 |
+| 25 | **Step 5 (high)¹** | 1.272 | 68% | 1.052 to 1.508 |
+| 26 | Claude Opus 4.7 (high)† | 1.267 | 68% | 1.157 to 1.377 |
+| 27 | Claude Sonnet 4.6 Thinking 16K | 1.155 | 66% | 1.060 to 1.260 |
+| 28 | **MiniMax M4 (high)** | 1.144 | 66% | 0.908 to 1.399 |
+| 29 | Xiaomi MiMo V2.6 Pro (thinking)※ | 0.969 | 64% | 0.861 to 1.074 |
+| 30 | Claude Opus 4.6 Thinking 16K | 0.622 | 59% | 0.427 to 0.791 |
+| 31 | Claude Opus 4.8 (xhigh) | 0.272 | 54% | 0.157 to 0.385 |
+| 32 | Muse Spark 1.1 (high) | 0.268 | 54% | 0.167 to 0.369 |
+| 33 | Gemini 4 Argon (high) | 0.257 | 54% | 0.169 to 0.345 |
+| 34 | Muse Spark 1.3 (high) | 0.002 | 50% | -0.072 to 0.082 |
+| 35 | GLM-5.2 (max) | -0.047 | 49% | -0.157 to 0.053 |
+| 36 | DeepSeek V4 Pro (high) | -0.084 | 49% | -0.180 to -0.010 |
+| 37 | Grok 4.7 (high) | -0.166 | 48% | -0.338 to 0.001 |
+| 38 | GPT-5.2 (medium) | -0.175 | 48% | -0.355 to -0.033 |
+| 39 | Claude Opus 4.8 (high)‡ | -0.241 | 47% | -0.342 to -0.131 |
+| 40 | Step 5 Preview (high) | -0.397 | 44% | -0.504 to -0.302 |
+| 41 | Gemini 3.8 Flash (high) | -0.401 | 44% | -0.487 to -0.314 |
+| 42 | Qwen 3.8 Max¶ | -0.407 | 44% | -0.494 to -0.314 |
+| 43 | Kimi K2.6 | -0.420 | 44% | -0.534 to -0.312 |
+| 44 | Muse Spark 1.2 (high) | -0.561 | 42% | -0.669 to -0.464 |
+| 45 | MiniMax-M3 | -0.624 | 41% | -0.742 to -0.520 |
+| 46 | DeepSeek V4.1 Flash 1214 (high) | -0.683 | 40% | -0.778 to -0.582 |
+| 47 | Mistral Medium 3.1 | -0.890 | 37% | -1.032 to -0.774 |
+| 48 | ByteDance Seed2.1 Pro | -0.905 | 37% | -1.000 to -0.809 |
+| 49 | DeepSeek V4.1 Flash (high) | -1.028 | 35% | -1.126 to -0.930 |
+| 50 | DeepSeek V4 Pro Preview | -1.043 | 35% | -1.167 to -0.931 |
+| 51 | Xiaomi MiMo V2.5 Pro | -1.186 | 33% | -1.316 to -1.049 |
+| 52 | Qwen 3 Max Preview | -1.189 | 33% | -1.389 to -1.025 |
+| 53 | Qwen3.8-27B^ | -1.198 | 33% | -1.328 to -1.094 |
+| 54 | Gemini 3.7 Flash (high) | -1.225 | 33% | -1.327 to -1.106 |
+| 55 | Qwen 3.6 Max Preview | -1.435 | 30% | -1.554 to -1.294 |
+| 56 | GLM-5.1 | -1.530 | 29% | -1.715 to -1.365 |
+| 57 | Kimi K2.5 Thinking | -1.587 | 28% | -1.745 to -1.420 |
+| 58 | Xiaomi MiMo V2 Pro | -1.718 | 26% | -1.958 to -1.508 |
+| 59 | Baidu Ernie 5.1 | -1.733 | 26% | -1.848 to -1.606 |
+| 60 | Mistral Large 4 (high) | -2.128 | 21% | -2.216 to -2.044 |
+| 61 | Mistral Large 3 | -2.276 | 20% | -2.392 to -2.158 |
+| 62 | Gemma 4 31B Reasoning | -2.278 | 20% | -2.348 to -2.187 |
+| 63 | ByteDance Seed2.0 Pro | -2.409 | 18% | -2.504 to -2.316 |
+| 64 | Gemini 3.5 Flash | -2.482 | 17% | -2.575 to -2.389 |
+| 65 | Gemini 3.1 Pro Preview | -2.664 | 16% | -2.777 to -2.554 |
+| 66 | Qwen 3.6 Plus | -2.783 | 15% | -2.952 to -2.627 |
+| 67 | Mistral Medium 3.5 | -2.909 | 13% | -3.006 to -2.815 |
+| 68 | Qwen 3.7 Max | -3.159 | 11% | -3.289 to -3.047 |
+| 69 | DeepSeek V3.2 | -3.366 | 10% | -3.620 to -3.075 |
+| 70 | Grok 4.6 (high) | -3.400 | 10% | -3.548 to -3.276 |
+| 71 | GPT-OSS-120B | -3.485 | 9% | -3.571 to -3.396 |
+| 72 | MiniMax-M2.7 | -4.255 | 5% | -4.410 to -4.116 |
+| 73 | Grok 4.3 | -4.744 | 3% | -4.927 to -4.564 |
+| 74 | Grok 4.5 (high) | -5.578 | 1% | -5.663 to -5.491 |
 
 ### Coverage Note
 
@@ -102,7 +102,7 @@ The shaded ranges show how much scores vary across 300 resamples of stories and 
 - ⁂ Qwen 4 Max (high): 397 of 400 stories completed.
 - ¹ Step 5 (high): 398 of 400 stories completed.
 
-Striped bars and badges identify incomplete story sets. Quality comparisons concern completed stories. The latest evaluations returned 63,621/63,816 planned judgments; 195 unavailable judgments are excluded from the scores. The Opus 5.5 high versus Opus 5 high comparison covers 50 matched prompts, with 298/300 usable judgments.
+Striped bars and badges identify incomplete story sets. Quality comparisons concern completed stories. The latest evaluations returned 63,921/64,116 planned judgments; 195 unavailable judgments are excluded from the scores. The Opus 5.5 high versus Opus 5 high comparison covers 50 matched prompts, with 298/300 usable judgments.
 
 Mistral Large 4 (high) completed all 400 prompts. Stories outside 600–800 words were regenerated from their original prompts, retaining the first response within range; 43 prompts required another draw, for 446 total generation calls. Its comparisons cover 26 opponents, including Mistral Large 3, with 20 matched stories per opponent and 3,112/3,120 usable judgments. [Comparison coverage](data/writing_mistral_large4_20261007/mistral_matchup_coverage.csv).
 
@@ -126,7 +126,7 @@ GPT-6.3 Astra (high) completed 400/400 prompts within the 600–800-word target.
 
 DeepSeek V4.1 Flash 1214 (high) completed 400/400 prompts within the 600–800-word target. Three evaluators judged each matchup in both story orders. Across 26 opponents and 520 matched story pairs, 3,120 of 3,120 planned judgments were usable. [Comparison coverage](data/writing_flash1214_20261214/flash1214_matchup_coverage.csv).
 
-Claude Opus 5.6 (high) and Claude Sonnet 5.6 (high) each completed all 400 prompts. Opus faced 27 opponents on 107 story pairs and Sonnet faced 29 on 114. Their 210 distinct pairs include 11 against each other. Opus won eight and tied three. Only pairs complete at the cutoff qualified for the original 120, which may favor faster judges. [Matchup results](data/writing_dec21_expansion_20261221/README.md#direct-comparisons) · [Additional comparisons](data/writing_dec21_expansion_20261221/additions.csv).
+Claude Opus 5.6 (high) and Claude Sonnet 5.6 (high) each completed all 400 prompts. Opus faced 28 opponents on 157 story pairs and Sonnet faced 29 on 114. Their 260 distinct pairs include 11 against each other. Opus won eight and tied three. Only pairs complete at the cutoff qualified for the original 120, which may favor faster judges. [Matchup results](data/writing_dec21_expansion_20261221/README.md#direct-comparisons) · [Additional comparisons](data/writing_dec21_expansion_20261221/additions.csv).
 
 Mistral 5 Flash (high) and MiniMax M4 (high) each completed 400 prompts. Step 5 (high) completed 398 after its provider filtered two prompts. Each faced 21 opponents across 46 matched story pairs. Of 774 planned judgments, 772 were usable across the 129 distinct pairs. [Comparison coverage](data/writing_dec21_expansion_20261221/matchup_coverage.csv).
 
@@ -136,7 +136,7 @@ Mistral 5 Flash (high) and MiniMax M4 (high) each completed 400 prompts. Step 5 
 
 Read each cell by row. Red means the row model performed better, blue means the column model performed better, and grey means the models were not directly compared. Near-white cells indicate close results. Both axes follow the leaderboard order. Earlier and newer evaluations contribute to both this chart and the rankings.
 
-Claude Opus 5.6 (high) won all 50 matched prompts in a separate comparison with Opus 5.5 (high). The 300 judgments from this study are excluded from the leaderboard. [Qualitative analysis and passages](reports/pair_analysis/claude-opus-5-6-high__vs__claude-opus-5-5-high__comparator_v2_eval_v6_opus56_vs_opus55_20261221_n50_cap3__subjective_v5_habits_range_strengths.md) · [Quantitative results](reports/pair_analysis/claude-opus-5-6-high__vs__claude-opus-5-5-high__comparator_v2_eval_v6_opus56_vs_opus55_20261221_n50_cap3__quantitative.md).
+Claude Opus 5.6 (high) won all 50 matched prompts against Opus 5.5 (high). The leaderboard and heatmap include all 300 judgments from this comparison. [Qualitative analysis and passages](reports/pair_analysis/claude-opus-5-6-high__vs__claude-opus-5-5-high__comparator_v2_eval_v6_opus56_vs_opus55_20261221_n50_cap3__subjective_v5_habits_range_strengths.md) · [Quantitative results](reports/pair_analysis/claude-opus-5-6-high__vs__claude-opus-5-5-high__comparator_v2_eval_v6_opus56_vs_opus55_20261221_n50_cap3__quantitative.md).
 
 The [GPT-6.3 Astra (high) versus GPT-6.2 Astra (high) comparison](reports/pair_analysis/gpt-6.3-astra-high__vs__gpt-6.2-astra-high__comparator_v2_eval_v5_astra63_vs_astra62_20261211_n50__subjective_v5_habits_range_evidence16_compact.md) examines how the two models tell stories from the same 50 briefs. The leaderboard includes the original 20 matched prompts. The [head-to-head results](reports/pair_analysis/gpt-6.3-astra-high__vs__gpt-6.2-astra-high__comparator_v2_eval_v5_astra63_vs_astra62_20261211_n50__quantitative.md) include 30 more prompts selected for this comparison.
 

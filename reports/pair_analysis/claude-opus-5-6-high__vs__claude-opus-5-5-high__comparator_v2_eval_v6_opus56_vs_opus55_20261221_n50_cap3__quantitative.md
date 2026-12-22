@@ -4,7 +4,7 @@ Across 50 matched prompts, Opus 5.6 won **50**, tied **0** and lost **0**. Its m
 
 Judges preferred Opus 5.6 in 149 of 150 decisions when it appeared first and 146 of 150 when it appeared second. These are repeated judgments on the same 50 prompts.
 
-The sample retains 20 prompts from the original schedule and adds 30 unused prompts selected with seed 2026122104. Three eligible judge families assessed each story pair in both orders. Of 300 scheduled judgments, 300 were valid and 300 contributed after order selection. We average orders within a judge and judges within a prompt. The interval describes variation across prompts. This study contributes no votes to the leaderboard.
+The sample retains 20 prompts from the original schedule and adds 30 unused prompts selected with seed 2026122104. Three eligible judge families assessed each story pair in both orders. Of 300 scheduled judgments, 300 were valid and 300 contributed after order selection. We average orders within a judge and judges within a prompt. The interval describes variation across prompts. The leaderboard includes these same 300 judgments, counting each matched prompt once.
 
 Opus 5.6 averaged 738.9 words and Opus 5.5 averaged 766.6. Mean disagreement across judges was 0.31 margin points. Switching presentation order changed a judge's margin by 0.34 points on average.
 
