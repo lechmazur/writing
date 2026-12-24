@@ -8,7 +8,7 @@ Higher ratings mean stronger estimated performance within this comparison set. S
 
 ![Comparison ratings](images/inter_llm_comparison_thurstone_ratings.png)
 
-The ranking combines judgments from earlier and newer evaluator models. It covers **76 writer models**, **1,375 direct model pairings**, **22,200 distinct story pairs**, and **144,623 judgments**. Each direct model pairing can include stories from multiple matched prompts. The chart shows 32 selected models; the table lists every rated model with its overall rank.
+The ranking combines judgments from earlier and newer evaluator models. It covers **76 writer models**, **1,375 direct model pairings**, **22,200 distinct story pairs**, and **144,623 judgments**. Each direct model pairing can include stories from multiple matched prompts. The chart shows 26 selected models; the table lists every rated model with its overall rank.
 
 The shaded ranges show how much scores vary across 300 resamples of stories and evaluators (bootstrap). The table gives the 95% bootstrap intervals. Estimated win chance is a model's average predicted probability of beating another model in the full comparison set.
 
@@ -16,10 +16,10 @@ The shaded ranges show how much scores vary across 300 resamples of stories and 
 
 | Rank | Model | Comparison score | Estimated win chance | 95% bootstrap interval |
 | ---: | --- | ---: | ---: | --- |
-| 1 | **Claude Opus 5.6 (high)** | 4.503 | 97% | 4.393 to 4.609 |
+| 1 | Claude Opus 5.6 (high) | 4.503 | 97% | 4.393 to 4.609 |
 | 2 | GPT-6.3 Astra (high) | 4.087 | 95% | 4.015 to 4.164 |
 | 3 | GPT-6.2 Astra (high) | 4.030 | 94% | 3.953 to 4.094 |
-| 4 | **Claude Sonnet 5.6 (high)** | 3.667 | 92% | 3.524 to 3.821 |
+| 4 | Claude Sonnet 5.6 (high) | 3.667 | 92% | 3.524 to 3.821 |
 | 5 | Claude Fable 5.2 (high) | 3.297 | 90% | 3.229 to 3.363 |
 | 6 | Qwen 4 Max (high)⁂ | 3.265 | 89% | 3.203 to 3.344 |
 | 7 | Claude Fable 5.1 (high) | 3.241 | 89% | 3.157 to 3.318 |
@@ -29,7 +29,7 @@ The shaded ranges show how much scores vary across 300 resamples of stories and 
 | 11 | Claude Opus 5 (high) | 2.774 | 85% | 2.670 to 2.881 |
 | 12 | GLM-5.3 (max) | 2.337 | 81% | 2.268 to 2.420 |
 | 13 | Claude Fable 5 (high)§ | 2.324 | 80% | 2.251 to 2.395 |
-| 14 | **GLM-5.4 (max)** | 2.105 | 78% | 1.938 to 2.269 |
+| 14 | GLM-5.4 (max) | 2.105 | 78% | 1.938 to 2.269 |
 | 15 | Kimi K3.1 Pro (high) | 2.089 | 78% | 2.019 to 2.157 |
 | 16 | GPT-5.6 Sol (xhigh) | 1.938 | 76% | 1.859 to 2.008 |
 | 17 | GPT-5.5 (xhigh) | 1.908 | 76% | 1.841 to 1.972 |
@@ -40,11 +40,11 @@ The shaded ranges show how much scores vary across 300 resamples of stories and 
 | 22 | GPT-5.4 (xhigh) | 1.422 | 70% | 1.327 to 1.533 |
 | 23 | Gemini 4 Carbon (high) | 1.360 | 69% | 1.285 to 1.436 |
 | 24 | Muse Wonder (high) | 1.337 | 69% | 1.277 to 1.406 |
-| 25 | **Mistral 5 Flash (high)** | 1.262 | 68% | 1.038 to 1.541 |
+| 25 | Mistral 5 Flash (high) | 1.262 | 68% | 1.038 to 1.541 |
 | 26 | Claude Opus 4.7 (high)† | 1.234 | 67% | 1.126 to 1.341 |
-| 27 | **Step 5 (high)¹** | 1.127 | 66% | 0.920 to 1.334 |
+| 27 | Step 5 (high)¹ | 1.127 | 66% | 0.920 to 1.334 |
 | 28 | Claude Sonnet 4.6 Thinking 16K | 1.123 | 66% | 1.008 to 1.218 |
-| 29 | **MiniMax M4 (high)** | 0.992 | 64% | 0.754 to 1.232 |
+| 29 | MiniMax M4 (high) | 0.992 | 64% | 0.754 to 1.232 |
 | 30 | Xiaomi MiMo V2.6 Pro (thinking)※ | 0.929 | 63% | 0.838 to 1.033 |
 | 31 | **Gemini 4 Neon (high)** | 0.611 | 59% | 0.417 to 0.794 |
 | 32 | Claude Opus 4.6 Thinking 16K | 0.589 | 58% | 0.399 to 0.756 |
@@ -174,7 +174,7 @@ GLM-5.1 / Muse Spark 1.1 (high): only two shared stories. [Shared-story counts](
 
 ![Story word counts](images/inter_llm_comparison_word_count_ci.png)
 
-Each dot is one completed story; diamonds mark model averages. Thin vertical lines show uncertainty around the averages. The shaded band is the 600–800-word target. The chart includes 12,759 completed stories from all 32 displayed models. This measures length rather than writing quality.
+Each dot is one completed story; diamonds mark model averages. Thin vertical lines show uncertainty around the averages. The shaded band is the 600–800-word target. The chart includes 10,359 completed stories from all 26 displayed models. This measures length rather than writing quality.
 
 Before the Mistral intake, six stories that exceeded 800 words were regenerated using their original prompts; the first replacement within 600–800 words was retained. The 12 comparisons that used a replaced story were rerun with the same evaluators and both story orders. The rankings and charts use these replacements.
 
